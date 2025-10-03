@@ -4,10 +4,12 @@
 <br>
 
 
-## **What is a UV?**
+## **1. What is a UV?**
   최근 빠르게 주목받고 있는 Ultra Fast Package/환경 관리 도구로서 Astral에서 Rust로 개발되었다. `pip`, `virtualenv`, `pip-tools`, `poetry`의 기능들을 골고루 합쳐놓은 듯한 도구
 
-## **💎 UV 특징**
+<br>
+
+## **2. UV 특징**
 
 1. 가상환경 관리
     - `uv venv .venv` 명령어를 통해 초고속으로 가상환경 생성
@@ -25,11 +27,23 @@
 4. 속도
     - Rust로 짜여 있어서 설치/빌드 속도가 pip/poetry 대비 수십 배 빠르다.(**⚡Ultra Fast**)
 
+<br>
 
-## **How to install UV?**
+## **3. How to install UV?**
 
-1. Without pip
+1. On macOS and Linux
     - `curl -LsSf https://astral.sh/uv/install.sh | sh`
 
 2. With pip
-    - pip install uv
+    - `pip install uv`
+
+3. With pipx
+    - `pipx install uv`
+
+4. etc..
+    - `brew install uv`, `pacman -S uv`, `powershell -c "irm https://astral.sh/uv/install.ps1 | iex"`
+
+<br>
+
+## **4. How to use UV?**
+
